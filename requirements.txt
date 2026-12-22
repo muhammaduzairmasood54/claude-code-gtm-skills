@@ -1,0 +1,9 @@
+# target-list-builder
+requests>=2.31
+# lead-list-qa
+pandas>=2.0
+openpyxl>=3.1
+dnspython>=2.4    # MX checks for sites that block bots
+rapidfuzz>=3.0
+# tests
+pytest>=8.0

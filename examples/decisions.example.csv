@@ -1,0 +1,9 @@
+﻿list,match,action,company,domain,website,linkedin,note,row,current_company,current_domain,issue,suggestion
+sample_leads.csv,intercom.com,drop,,,,,Placeholder left in the opener,3,Intercom,intercom.com,"Personalization has leftover placeholders: Hi {{first_name}}, saw Intercom is hiring.",Keep or drop.
+sample_leads.csv,zendesk.com,drop,,,,,"Role inbox, not a person",4,Zendesk,zendesk.com,"Role-based email (info@, sales@, ...): 'info@zendesk.com'",Keep or drop.
+sample_leads.csv,twitter.com,edit,X,x.com,,,Rebrand to X,5,Twitter,twitter.com,Domain redirects to a different company domain: twitter.com -> x.com,"Redirects to x.com. Rebrand: action=edit, domain=x.com (and new company name). Acquired by another company: action=drop."
+sample_leads.csv,pipedrive.com,drop,,,,,Personal email and AI text in the opener,10,Pipedrive,pipedrive.com,"Free email provider on a B2B list: 'hugo.silva@gmail.com'; Personalization has AI artifacts: As an AI language model, I think Pipedrive is great.",Keep or drop.
+sample_leads.csv,row:12,keep,,,,,,12,Salesforce,salesforce.com,Too many contacts at one company: 4 contacts at Salesforce (cap 3); keep the best fit,Too many contacts at this account. Drop the least relevant.
+sample_leads.csv,row:13,keep,,,,,,13,Salesforce,salesforce.com,Too many contacts at one company: 4 contacts at Salesforce (cap 3); keep the best fit,Too many contacts at this account. Drop the least relevant.
+sample_leads.csv,row:14,keep,,,,,,14,Salesforce,salesforce.com,Too many contacts at one company: 4 contacts at Salesforce (cap 3); keep the best fit,Too many contacts at this account. Drop the least relevant.
+sample_leads.csv,row:15,drop,,,,,Field marketing is the weakest fit,15,Salesforce,salesforce.com,Too many contacts at one company: 4 contacts at Salesforce (cap 3); keep the best fit,Too many contacts at this account. Drop the least relevant.

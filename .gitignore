@@ -1,0 +1,14 @@
+# run folders and outputs
+lists/
+*_QA.xlsx
+*_QA_clean.csv
+*_QA_summary.md
+*_decisions.csv
+qa_profile.json
+.domain_cache.json
+*.xlsx
+# secrets and caches
+.env
+__pycache__/
+.pytest_cache/
+*.log
